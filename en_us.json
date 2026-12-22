@@ -1,0 +1,22 @@
+{
+  "item.oleg.note": "Old note",
+  "subtitles.oleg.footsteps": "Footsteps",
+  "subtitles.oleg.knock": "Knocking",
+  "subtitles.oleg.whisper": "Whispering",
+  "subtitles.oleg.drone": "Low drone",
+  "message.oleg.1": "Did you leave the light on for me?",
+  "message.oleg.2": "Don't turn around so fast.",
+  "message.oleg.3": "We have already talked. You forgot.",
+  "message.oleg.4": "There is one shadow too many in your house.",
+  "note.oleg.1.title": "Page from a forester's log",
+  "note.oleg.1.text": "If you are reading this, you built where I built. At night there are three knocks. Two nights I did not open. On the third, the knock came from inside. — V. Krainov",
+  "note.oleg.2.title": "Letter with no envelope",
+  "note.oleg.2.text": "Vitya, we are leaving the village. Neighbors come home twice: first the man, then a minute later the same man again. The second knows everything but his name. Ask for the name. — Mother",
+  "note.oleg.3.title": "Internal memo, Object 17",
+  "note.oleg.3.text": "Patient O. drew the village a year before it was built. Today he drew a house that does not exist yet, with someone inside. That someone is reading this memo. — Nurse Vera Somova",
+  "note.oleg.4.title": "A page in a child's handwriting",
+  "note.oleg.4.text": "My name is Oleg. The doctor says I was made up so someone would have something to fear. If you hear my voice, do not answer. I have not spoken since I learned to write.",
+  "entity.oleg.hunter": "Hunter",
+  "subtitles.oleg.hunter_growl": "Hunter growls",
+  "subtitles.oleg.hunter_screech": "Hunter screeches"
+}

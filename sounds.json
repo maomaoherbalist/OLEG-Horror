@@ -1,0 +1,50 @@
+{
+  "footsteps": {
+    "subtitle": "subtitles.oleg.footsteps",
+    "sounds": [
+      {
+        "name": "oleg:footsteps"
+      }
+    ]
+  },
+  "knock": {
+    "subtitle": "subtitles.oleg.knock",
+    "sounds": [
+      {
+        "name": "oleg:knock"
+      }
+    ]
+  },
+  "whisper": {
+    "subtitle": "subtitles.oleg.whisper",
+    "sounds": [
+      {
+        "name": "oleg:whisper"
+      }
+    ]
+  },
+  "drone": {
+    "subtitle": "subtitles.oleg.drone",
+    "sounds": [
+      {
+        "name": "oleg:drone"
+      }
+    ]
+  },
+  "hunter_growl": {
+    "subtitle": "subtitles.oleg.hunter_growl",
+    "sounds": [
+      {
+        "name": "oleg:hunter_growl"
+      }
+    ]
+  },
+  "hunter_screech": {
+    "subtitle": "subtitles.oleg.hunter_screech",
+    "sounds": [
+      {
+        "name": "oleg:hunter_screech"
+      }
+    ]
+  }
+}
