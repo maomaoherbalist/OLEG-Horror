@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o "OLEG-source-0.3.0*.zip"
+      - run: unzip -o "$(ls OLEG-source-*.zip | sort -V | tail -n 1)"
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
